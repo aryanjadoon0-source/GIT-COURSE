@@ -1,0 +1,39 @@
+ /*Navigation */
+ #navbar{
+    flex-direction: column;
+ }
+ /* Home Section */
+
+#home{
+
+}
+  /*services section */
+#services{
+  flex-direction: column;
+}
+
+#services .box{
+
+}
+
+ /*Client section */
+ 
+ #clients{
+    flex-wrap: wrap;
+ }
+  #clients img{
+   width: 56px ;
+   padding: 26px;
+ }
+ /* Contact us section */
+
+ /* Footer */
+
+ /* Utillity clases */
+ .h-primaey{
+    font-size: 26px;
+ }
+ .btn{
+    font-size: 13px;
+    padding: 4px 10px;
+ }
